@@ -18,7 +18,7 @@
   var UI = {
     sv: {
       skipToContent: 'Hoppa till innehållet',
-      intro: 'En läsning för varje dag i adventet, från 1 till 25 december.',
+      intro: 'En läsning för varje dag under julfastan, från 1 till 25 december.',
       introSim: 'En läsning per dag, 1–25 december',
       subtitle: 'Mor Ignatius gruppen',
       sayingTitle: 'Visdomsord från kyrkofäderna',
