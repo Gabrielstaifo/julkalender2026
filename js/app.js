@@ -463,9 +463,9 @@
       tile.href = dayUrl(day);
       var stateKey = isToday(day) ? 'today' : 'open';
       tile.setAttribute('aria-label', 'Day ' + displayDay(day) + ' — ' + t(stateKey, 'sv'));
-      // Only a finished quiz earns a star on its day tile.
+      // A finished quiz earns a star on its day tile, including today's tile.
       var record = window.AdventProgress ? window.AdventProgress.getDay(day) : null;
-      if (!isToday(day) && record && record.completed) {
+      if (record && record.completed) {
         var star = document.createElement('span');
         star.className = 'tile__star';
         star.setAttribute('aria-hidden', 'true');
